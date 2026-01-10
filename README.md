@@ -16,7 +16,7 @@ ML Engineer specializing in LLM-enabled applications and building intelligent sy
 - Prompt engineering, fine-tuning, and RAG systems
 
 **Tools:**
-- VS Code, Git, Docker
+- Linux (I use Arch BTW), Git, Docker
 - Vector databases, model serving infrastructure
 
 ## 📫 Contact
